@@ -1,1 +1,2 @@
 1/R:
+2/R:Si products es null al hacer map nos va a mostrar error ya que el método del useEddect usa POST y a en el momento que retornaría el product id y el product title y al ser null no debería hacerlo  
