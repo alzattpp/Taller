@@ -3,3 +3,19 @@
 2/R:Si products es null al hacer map nos va a mostrar error ya que el método del useEddect usa POST y a en el momento que retornaría el product id y el product title y al ser null no debería hacerlo.
 
 3/R:Si el fetch retorna algún error el componente no se obtendrán los productos que "esta llamando", y creería que debería poner el método en este caso el GET para obtener los productos.
+
+pregintas parte B
+
+1/El use client sirve para donde este relacionado el cliente, y usar algún hook
+
+2/El layout.tsx se encuentra la metadata de la ruta, y se encuentra un layout general
+
+3/Para definir rutas dinámicas se usa el page.tsx
+
+4/En next se suelen usar para validaciones librerías como zod que sirve para diferentes tipos de validaciones y es útil para la parte de la implementación de formularios 
+
+5/zodResolver es para los caracteres y es útil porque resuelve errores como lo es el formato del texto
+
+6/para la proteccion de rutas en Next conozco el Uso de middlewares
+
+7/Un HOC es un componente que sirve para...
