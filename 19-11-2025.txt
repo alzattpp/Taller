@@ -1,2 +1,5 @@
 1/R:
-2/R:Si products es null al hacer map nos va a mostrar error ya que el método del useEddect usa POST y a en el momento que retornaría el product id y el product title y al ser null no debería hacerlo  
+
+2/R:Si products es null al hacer map nos va a mostrar error ya que el método del useEddect usa POST y a en el momento que retornaría el product id y el product title y al ser null no debería hacerlo.
+
+3/R:Si el fetch retorna algún error el componente no se obtendrán los productos que "esta llamando", y creería que debería poner el método en este caso el GET para obtener los productos.
